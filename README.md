@@ -64,3 +64,7 @@ This repo uses a local-first, solo-developer TCTBP workflow.
 ## Next Step
 
 The current branch focus is release readiness: keep the package flow, validation, and user-facing documentation aligned with the implementation state.
+
+## Licence
+
+Original material owned by Ken Boyle in this revision is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Third-party material keeps its own terms.
